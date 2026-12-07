@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Ortiz Gamboa | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="console" id="console">
+  <!-- Lado izquierdo -->
+  <aside class="side left">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 64 44" width="56"><path d="M20 2v40l10 3V12c0-3 1-4 3-3 3 1 3 5 3 8v14c8 3 14 0 14-8 0-7-4-10-12-12-5-1-12-3-18-6Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>PlayStation</span>
+    </div>
+    <div class="dpad" aria-label="Navegación">
+      <button class="up" aria-label="Inicio" data-act="home"></button>
+      <button class="lf" aria-label="Pantalla anterior" data-act="prev"></button>
+      <button class="rt" aria-label="Pantalla siguiente" data-act="next"></button>
+      <button class="dn" aria-label="Contacto" data-act="contact"></button>
+    </div>
+    <div class="pill-wrap"><i class="pill"></i><span>SELECT</span></div>
+    <button class="stick" aria-label="Pantalla anterior" data-act="prev"></button>
+  </aside>
+
+  <!-- Pantalla -->
+  <section class="screen" id="screen" aria-live="polite">
+    <div class="crt">
+
+      <!-- 0 Inicio -->
+      <article class="scr active" data-name="inicio">
+        <header class="hud"><span>ACTIVE</span><span>STATUS: READY</span></header>
+        <button class="play" id="playBtn" aria-label="Reproducir">
+          <span class="tri"></span><strong>REPRODUCIR</strong><small>FOXHOUND TACTICAL DATA</small>
+        </button>
+        <footer class="hud"><span>MISSION LOG: [ALPHA]</span><span>LOAD/REPROD</span></footer>
+      </article>
+
+      <!-- 1 Quién soy -->
+      <article class="scr" data-name="quien-soy">
+        <h1>HOLA SOY FELIPE ORTIZ GAMBOA</h1>
+        <div class="about">
+          <div class="photo frame" aria-label="Foto de perfil">
+            <svg viewBox="0 0 100 120"><path d="M50 10c-14 0-22 10-22 24 0 12 6 22 14 26-14 4-26 14-26 32v10h68v-10c0-18-12-28-26-32 8-4 14-14 14-26 0-14-8-24-22-24Z" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+          </div>
+          <div class="bio frame">
+            <h2>QUIEN SOY</h2>
+            <p>Desarrollador full stack en formación, enfocado en Java y Spring Boot. Vivo en Bogotá y me gusta construir aplicaciones web completas, del backend al frontend.</p>
+            <p>Estoy buscando mi primera oportunidad para crecer en un equipo de desarrollo de software.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 Habilidades -->
+      <article class="scr" data-name="habilidades">
+        <h1>MIS HABILIDADES TECNICAS SON</h1>
+        <ul class="skills">
+          <li><b>J</b>Java</li><li><b>Py</b>Python</li>
+          <li><b>JS</b>JavaScript</li><li><b>PG</b>PostgreSQL</li>
+          <li><b>5</b>HTML</li><li><b>K8</b>Kubernetes</li>
+          <li><b>3</b>CSS</li><li><b>SQL</b>SQL</li>
+          <li><b>SB</b>Spring Boot</li><li><b>⚛</b>React.js</li>
+          <li><b>Git</b>Git</li><li><b>🐳</b>Docker &amp; K8s</li>
+        </ul>
+      </article>
+
+      <!-- 3 Proyectos -->
+      <article class="scr" data-name="proyectos">
+        <h1>CATALOGO DE PROYECTOS RECIENTES Y COLABORATIVOS</h1>
+        <div class="cols">
+          <div>
+            <h2>PROYECTOS RECIENTES</h2>
+            <div class="proj"><b>&lt;/&gt;</b><div><h3>Apex Engine</h3><p>Full-stack Java backend for a 3D engine. (Java, Spring Boot, SQL)</p></div></div>
+            <div class="proj"><b>▯</b><div><h3>Horizon Mobile</h3><p>React Native task management app. (React, React Native, Python API)</p></div></div>
+            <div class="proj"><b>&gt;_</b><div><h3>Core Ops Suite</h3><p>Internal tooling platform for operations. (React.js, PostgresSQL, Kubernetes)</p></div></div>
+          </div>
+          <div>
+            <h2>COLABORACIONES</h2>
+            <div class="proj"><b>◎</b><div><h3>Orion Mesh</h3><p>Distributed data pipeline for IoT. (Java, Python, Docker, Kubernetes)</p></div></div>
+            <div class="proj"><b>➚</b><div><h3>Titan Dev Kit</h3><p>Documentation hub and dev portal. (React.js, HTML, CSS, React.js)</p></div></div>
+            <div class="proj"><b>⚙</b><div><h3>System Integrity</h3><p>CI/CD pipeline automation suite. (Python, Docker, K8s, Git)</p></div></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 Contacto -->
+      <article class="scr" data-name="contacto">
+        <h1>TIENES ALGUNA IDEA EN MENTE?<small>PONTE EN CONTACTO CONMIGO Y LO MATERIALIZAMOS</small></h1>
+        <div class="cols contact">
+          <form id="form" novalidate>
+            <label>NOMBRE:<input class="frame" id="nombre" autocomplete="name" placeholder="Tu nombre"></label>
+            <label>EMAIL:<input class="frame" id="email" type="email" autocomplete="email" placeholder="ejemplo@correo.com"></label>
+            <label>MENSAJE:<textarea class="frame" id="mensaje" rows="3" placeholder="Cuéntame tu idea"></textarea></label>
+            <div class="row"><button class="send" type="submit">ENVIAR</button><span id="status" role="status"></span></div>
+          </form>
+          <nav class="links">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><b>in</b>LinkedIn</a>
+            <a href="https://github.com/" target="_blank" rel="noopener"><b>GH</b>GitHub</a>
+            <a href="mailto:felipeortizgamboa@example.com"><b>✉</b>Email:</a>
+            <p>felipeortizgamboa@example.com</p>
+          </nav>
+        </div>
+      </article>
+
+      <!-- 5 System off -->
+      <article class="scr center" data-name="off">
+        <h1 class="big">SYSTEM OFF</h1>
+        <p id="offMsg">APAGANDO SISTEMA...</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Lado derecho -->
+  <aside class="side right">
+    <div class="logo sony" aria-hidden="true">SONY</div>
+    <div class="faces" aria-label="Acciones">
+      <button class="tri-b" aria-label="Inicio" data-act="home">△</button>
+      <button class="sq-b" aria-label="Pantalla anterior" data-act="prev">□</button>
+      <button class="ci-b" aria-label="Apagar" data-act="off">○</button>
+      <button class="cr-b" aria-label="Pantalla siguiente" data-act="next">✕</button>
+    </div>
+    <div class="pill-wrap"><i class="pill play-pill"></i><span>PLAY</span></div>
+    <button class="stick" aria-label="Pantalla siguiente" data-act="next"></button>
+  </aside>
+</main>
+<p class="hint">Usa ← → del teclado, el D-pad o los botones △ □ ○ ✕ para navegar</p>
+<script src="js/app.js"></script>
+</body>
+</html>
