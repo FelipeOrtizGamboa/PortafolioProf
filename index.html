@@ -1,134 +1,577 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Felipe Ortiz Gamboa | Portafolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="img/profiles.png" type="image/x-icon">
+
+    <!--=============== REMIXICONS ===============-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!--=============== SWIPER CSS ===============-->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>Portafolio Felipe</title>
 </head>
+
 <body>
-<main class="console" id="console">
-  <!-- Lado izquierdo -->
-  <aside class="side left">
-    <div class="logo" aria-hidden="true">
-      <svg viewBox="0 0 64 44" width="56"><path d="M20 2v40l10 3V12c0-3 1-4 3-3 3 1 3 5 3 8v14c8 3 14 0 14-8 0-7-4-10-12-12-5-1-12-3-18-6Z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
-      <span>PlayStation</span>
-    </div>
-    <div class="dpad" aria-label="Navegación">
-      <button class="up" aria-label="Inicio" data-act="home"></button>
-      <button class="lf" aria-label="Pantalla anterior" data-act="prev"></button>
-      <button class="rt" aria-label="Pantalla siguiente" data-act="next"></button>
-      <button class="dn" aria-label="Contacto" data-act="contact"></button>
-    </div>
-    <div class="pill-wrap"><i class="pill"></i><span>SELECT</span></div>
-    <button class="stick" aria-label="Pantalla anterior" data-act="prev"></button>
-  </aside>
+    <!--==================== HEADER ====================-->
 
-  <!-- Pantalla -->
-  <section class="screen" id="screen" aria-live="polite">
-    <div class="crt">
+    <header class="header" id="header">
 
-      <!-- 0 Inicio -->
-      <article class="scr active" data-name="inicio">
-        <header class="hud"><span>ACTIVE</span><span>STATUS: READY</span></header>
-        <button class="play" id="playBtn" aria-label="Reproducir">
-          <span class="tri"></span><strong>REPRODUCIR</strong><small>FOXHOUND TACTICAL DATA</small>
-        </button>
-        <footer class="hud"><span>MISSION LOG: [ALPHA]</span><span>LOAD/REPROD</span></footer>
-      </article>
+        <nav class="nav container">
+            <a href="" class="nav__logo">
+                Felipe Ortiz Gamboa
+            </a>
 
-      <!-- 1 Quién soy -->
-      <article class="scr" data-name="quien-soy">
-        <h1>HOLA SOY FELIPE ORTIZ GAMBOA</h1>
-        <div class="about">
-          <div class="photo frame" aria-label="Foto de perfil">
-            <svg viewBox="0 0 100 120"><path d="M50 10c-14 0-22 10-22 24 0 12 6 22 14 26-14 4-26 14-26 32v10h68v-10c0-18-12-28-26-32 8-4 14-14 14-26 0-14-8-24-22-24Z" fill="none" stroke="currentColor" stroke-width="3"/></svg>
-          </div>
-          <div class="bio frame">
-            <h2>QUIEN SOY</h2>
-            <p>Desarrollador full stack en formación, enfocado en Java y Spring Boot. Vivo en Bogotá y me gusta construir aplicaciones web completas, del backend al frontend.</p>
-            <p>Estoy buscando mi primera oportunidad para crecer en un equipo de desarrollo de software.</p>
-          </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list grid">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">
+                            <i class="ri-home-5-line"></i> Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">
+                            <i class="ri-trophy-line"></i> Skills
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#qualification" class="nav__link">
+                            <i class="ri-book-open-line"></i> Titulos
+                        </a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="#services" class="nav__link">
+                            <i class="ri-briefcase-line"></i> Servicios
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">
+                            <i class="ri-image-line"></i> Proyectos
+                        </a>
+                    </li> 
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">
+                            <i class="ri-chat-3-line"></i> Contactos
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+
+            <div class="nav__buttons">
+                <!-- Theme change button -->
+                <i class="ri-moon-line change-theme" id="theme-button"></i>
+
+                <!-- Toggle button -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-4-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+        <!--==================== HOME ====================-->
+        <section class="home section" id="home">
+            <div class="home__container container grid section__border">
+                <div class="home__data grid">
+                    <h1 class="home__title">
+                        Bienvenidos, soy Felipe <br>
+                        Fullstack Developer <br>
+                        de Colombia <br>
+                    </h1>
+
+                    <div class="home__perfil">
+                        <img src="img/perfil1.png" alt="Foto de perfil de Felipe Ortiz Gamboa">
+                    </div>
+
+                    <ul class="home__social">
+                        <a href="https://www.linkedin.com/in/felipe-ortiz-gamboa-desarrollador-fullstack/" target="_blank" class="home__social-link">
+                            <i class="ri-linkedin-box-line"></i>
+                        </a>
+
+                        <a href="https://github.com/FelipeOrtizGamboa" target="_blank" class="home__social-link">
+                            <i class="ri-github-line"></i>
+                        </a>
+
+                        <a href="documents/HV_FelipeOrtizGamboa_Desarrollo_Software.pdf" target="_blank" class="home__social-link">
+                            <i class="ri-file-paper-line"></i>
+                        </a>
+                    </ul>
+                </div>
+
+
+                <!--==================== HOME INFO 1 ====================-->
+                <div class="home__info">
+                    <div>
+                        <h3 class="home__info-title">
+                            BIOGRAFÍA
+                        </h3>
+
+                        <p class="home__info-description">
+                            "Soy Felipe, Desarrollador FullStack.
+                            Plasmo tus ideas en proyectos tangibles.
+                            Desde el rinconcito de mi casa para el mundo."
+                    </div>
+
+                    <div>
+                        <h3 class="home__info-title">
+                            CONTÁCTAME
+                        </h3>
+
+                        <p class="home__info-description">
+                            Colombia, Bogotá <br>
+                            pipegambortiz@gmail.com <br>
+                            +57 3209563452 <br>
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="home__info-title">
+                            PARA QUÉ SOY BUENO
+                        </h3>
+
+                        <p class="home__info-description">
+                            Creación de Sitios Web <br>
+                        </p>
+                    </div>
+
+                </div>
+
+                <!--==================== HOME INFO 2 ====================-->
+                <div class="home__info">
+                    <div>
+                        <h3 class="home__info-title">
+                            AÑOS DE EXPERIENCIA EN TECNOLOGÍA
+                        </h3>
+
+                        <p class="home__info-number">
+                            06+
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="home__info-title">
+                            PROYECTOS COMPLETADOS
+                        </h3>
+
+                        <p class="home__info-number">
+                            3+
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== SKILLS ====================-->
+        <section class="skills section" id="skills">
+            <h2 class="section__title">Skills</h2>
+            <span class="section__subtitle">Mis skill favoritas</span>
+
+            <div class="skills__container container grid section__border">
+
+                <!--==================== SKILLS 1 ====================-->
+                <div class="skills__content">
+                    <h3 class="skills__title">
+                        <i class="ri-braces-line"></i> Desarrollo Fron-End
+                    </h3>
+
+                    <div class="skills__info">
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/html-1.svg" alt="skills image">
+                            </div>
+
+                            <h3 class="skills__name">HTML</h3>
+                            <span class="skills__subtitle">Intermedio</span>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/css-3.svg" alt="skills image">
+                            </div>
+
+                            <h3 class="skills__name">CSS</h3>
+                            <span class="skills__subtitle">Intermedio</span>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/logo-javascript.svg" alt="skills image">
+                            </div>
+
+                            <h3 class="skills__name">JavaScript</h3>
+                            <span class="skills__subtitle">Intermedio</span>
+                        </div>
+
+
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/git-icon.svg" alt="skills image">
+                            </div>
+
+                            <h3 class="skills__name">GitHub</h3>
+                            <span class="skills__subtitle">Intermedio</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!--==================== SKILLS 2 ====================-->
+                <div class="skills__content">
+                    <h3 class="skills__title">
+                        <i class="ri-brackets-line"></i> Backend & Terminal
+                    </h3>
+
+                    <div class="skills__info">
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/SQL.svg" alt="skills image" class="width__terminal">
+                            </div>
+
+                            <h3 class="skills__name">SQL</h3>
+                            <span class="skills__subtitle">Medio</span>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/nodejs.svg" alt="skills image" class="width__terminal">
+                            </div>
+
+                            <h3 class="skills__name">Node.js</h3>
+                            <span class="skills__subtitle">Medio</span>
+                        </div>
+
+                        <div class="skills__data">
+                            <div class="skills__blob">
+                                <img src="img/terminal.svg" alt="skills image" class="width__terminal">
+                            </div>
+
+                            <h3 class="skills__name">Bash</h3>
+                            <span class="skills__subtitle">Intermedio</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--==================== QUALIFICATION ====================-->
+        <section class="qualification section" id="qualification">
+            <h2 class="section__title">Titulos</h2>
+            <span class="section__subtitle">Experiencia & Educación</span>
+
+            <div class="qualification__container container grid section__border">
+
+                <!--==================== QUALIFICATION 1 ====================-->
+                <div class="qualification__content">
+                    <h3 class="qualification__title">
+                        <i class="ri-pencil-ruler-2-line"></i> Educación
+                    </h3>
+
+                    <div class="qualification__info">
+
+                        <div>
+                            <h3 class="qualification__name">
+                                Tecnólogo en Análisis y Desarrollo de Software
+                            </h3>
+                            <span class="qualification__country">SENA - Bogotá</span>
+                            <span class="qualification__year">2025 - Actual</span>
+                        </div>
+                        <div>
+                            <h3 class="qualification__name">
+                                Desarrollador FullStack JAVA
+                            </h3>
+                            <span class="qualification__country">GENERATION Colombia - Bogotá</span>
+                            <span class="qualification__year">2026</span>
+                        </div>
+                        <div>
+                            <h3 class="qualification__name">
+                                Técnico en Sistemas
+                            </h3>
+                            <span class="qualification__country">SENA - Bogotá</span>
+                            <span class="qualification__year">2021 - 2022</span>
+                        </div>
+
+                        <div>
+                            <h3 class="qualification__name">
+                                Técnico en Digitación y Sistematización de Datos
+                            </h3>
+                            <span class="qualification__country">CIES - Bogotá</span>
+                            <span class="qualification__year">2018 - 2019</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!--==================== QUALIFICATION 2 ====================-->
+                <div class="qualification__content add_bottom">
+                    <h3 class="qualification__title">
+                        <i class="ri-building-line"></i> Trabajos
+                    </h3>
+
+                    <div class="qualification__info">
+
+                        <div>
+                            <h3 class="qualification__name">
+                                Soporte Técnico
+                            </h3>
+                            <span class="qualification__country">RENTACOMPUTO - Bogotá</span>
+                            <span class="qualification__year">2025 - 2026</span>
+                        </div>
+
+                        <div>
+                            <h3 class="qualification__name">
+                                Soporte Técnico
+                            </h3>
+                            <span class="qualification__country">PC COM - Bogotá</span>
+                            <span class="qualification__year">2022 - 2023</span>
+                        </div>
+
+                        <div>
+                            <h3 class="qualification__name">
+                                Auxiliar de Sistemas
+                            </h3>
+                            <span class="qualification__country">IPS PSQ S.A.S. - Bogotá</span>
+                            <span class="qualification__year">2020 - 2022</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <img src="img/shape-circle.svg" alt="qualification img" class="qualification__img">
+        </section>
+
+        <!--==================== SERVICES ====================-->
+        <section class="services section" id="services">
+            <h2 class="section__title">Servicios</h2>
+            <span class="section__subtitle">¿Qué ofrezco?</span>
+
+            <div class="services__container container grid section__border">
+
+                <div class="services__card">
+                    <i class="ri-code-line"></i>
+
+                    <h2 class="services__title">
+                      Páginas<br>
+                        Web
+                    </h2>
+
+                    <p class="services__description">
+                    Transformo ideas en sitios web poderosos que destacan tu marca y atraen a tu audiencia ideal con diseños funcionales e impactantes.      </p>
+                    <div class="services__border"></div>
+                </div>
+
+        </section>
+
+        <!--==================== PROJECTS ====================-->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Proyectos</h2>
+            <span class="section__subtitle">Trabajos más recientes</span>
+
+            <div class="container section__border">
+                <div class="projects__container swiper mySwiper">
+                    <div class="swiper-wrapper">
+
+                        <!--==================== PROJECTS 1 ====================-->
+                        <div class="projects__content swiper-slide">
+                            <img src="img/project1.png" alt="projects image" class="projects__img">
+
+                            <div>
+                                <span class="projects__subtitle">Ratón de Biblioteca</span>
+                                <h1 class="projects__title">Ecommerce librería virtual</h1>
+
+                                <a href="https://andresflorezdev.github.io/COUDEX_FRONT_GROUP_6/" class="projects__button" target="_blank">
+                                    Ver demo <i class="ri-arrow-right-line"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!--==================== PROJECTS 2 ====================-->
+                        <div class="projects__content swiper-slide">
+                            <img src="img/project2.png" alt="projects image" class="projects__img">
+
+                            <div>
+                                <span class="projects__subtitle">WEB</span>
+                                <h1 class="projects__title">TaskPlaning</h1>
+
+                                <a href="https://felipeortizgamboa.github.io/TaskPlanning/" class="projects__button" target="_blank">
+                                    Ver demo <i class="ri-arrow-right-line"></i>
+                                                  </a>
+                            </div>
+                        </div>
+
+                        <!--==================== PROJECTS 3 ====================-->
+                        <!-- <div class="projects__content swiper-slide">
+                            <img src="img/project3.jpg" alt="projects image" class="projects__img">
+
+                            <div>
+                                <span class="projects__subtitle">Animation</span>
+                                <h1 class="projects__title">Animation Prototypes</h1>
+
+                                <a href="#" class="projects__button">
+                                    Viem demo <i class="ri-arrow-right-line"></i>
+                                </a>
+                            </div>
+                        </div> -->
+
+
+                        <!--==================== Swiper arrows ====================-->
+                        <div class="swiper-button-next">
+                            <i class="ri-arrow-right-s-line"></i>
+                        </div>
+
+                        <div class="swiper-button-prev">
+                            <i class="ri-arrow-left-s-line"></i>
+                        </div>
+
+                        <!--==================== Swiper pagination ====================-->
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+        </section>
+
+        <!--==================== CONTACT ====================-->
+        <section class="contact section" id="contact">
+            <h2 class="section__title">Contacto</h2>
+            <span class="section__subtitle">Estás a un click de contactarme</span>
+
+            <div class="contact__container container grid section__border">
+                <div class="contact__content">
+                    <h3 class="contact__title">
+                        <i class="ri-chat-3-line"></i> Charlemos
+                    </h3>
+
+                    <div class="contact__info">
+                        <div class="contact__data">
+                            <span class="contact__data-title">Email</span>
+                            <span class="contact__data-info">pipegambortiz@gmail.com</span>
+
+                        </div>
+
+                        <div class="contact__data">
+                            <span class="contact__data-title">Whatsapp</span>
+                            <span class="contact__data-info">+57 3209563452</span>
+                            <!-- Insert real number plus country code -->
+                            <a href="https://api.whatsapp.com/send?phone=573209563452&text=Hola, tengo un proyecto en mente!"
+                                target="_blank" class="contact__button">
+                                Write me <i class="ri-arrow-right-line"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="contact__content">
+                    <h3 class="contact__title">
+                        <i class="ri-send-plane-line"></i> Tienes una idea, cuéntame sobre ella.
+                    </h3>
+
+                    <form action="" class="contact__form" id="contact-form">
+                        <div class="contact__form-div">
+                            <label class="contact__form-tag">Nombres</label>
+                            <input type="text" name="user_name" required placeholder="Escriba sus Nombres"
+                                class="contact__form-input" id="contact-name">
+                        </div>
+
+                        <div class="contact__form-div">
+                            <label class="contact__form-tag">Correo</label>
+                            <input type="email" name="user_email" required placeholder="Escriba sus Correo"
+                                class="contact__form-input" id="contact-email">
+                        </div>
+
+                        <div class="contact__form-div contact__form-area">
+                            <label class="contact__form-tag">Proyecto</label>
+                            <textarea name="user_project" placeholder="Describa su proyecto" id="contact-project"
+                                class="contact__form-input"></textarea>
+                        </div>
+
+                        <p class="contact__message" id="contact-message"></p>
+<div class="div__button">
+
+                                      <button type="submit" class="contact__button">
+                            Enviar <i class="ri-arrow-right-up-line"></i>
+                        </button>
+                </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Felipe</h1>
+            <p>FullStack Developer</p>
+
+            <ul class="footer__list">
+                <li>
+                    <a href="#home" class="footer__link">inicio</a>
+                </li>
+
+                <li>
+                    <a href="#skills" class="footer__link">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#projects" class="footer__link">Proyectos</a>
+                </li>
+            </ul>
+
+            <ul class="footer__social">
+                <a href="https://www.linkedin.com/in/felipe-ortiz-gamboa-desarrollador-fullstack/" target="_blank" class="footer__social-link">
+                    <i class="ri-linkedin-box-line"></i>
+                </a>
+
+                <a href="https://github.com/FelipeOrtizGamboa" target="_blank" class="footer__social-link">
+                    <i class="ri-github-line"></i>
+                </a>
+
+            </ul>
+
+            <span class="footer__copy">
+                &#169; Copyright Felipe. All rights reserved
+            </span>
         </div>
-      </article>
+    </footer>
 
-      <!-- 2 Habilidades -->
-      <article class="scr" data-name="habilidades">
-        <h1>MIS HABILIDADES TECNICAS SON</h1>
-        <ul class="skills">
-          <li><b>J</b>Java</li><li><b>Py</b>Python</li>
-          <li><b>JS</b>JavaScript</li><li><b>PG</b>PostgreSQL</li>
-          <li><b>5</b>HTML</li><li><b>K8</b>Kubernetes</li>
-          <li><b>3</b>CSS</li><li><b>SQL</b>SQL</li>
-          <li><b>SB</b>Spring Boot</li><li><b>⚛</b>React.js</li>
-          <li><b>Git</b>Git</li><li><b>🐳</b>Docker &amp; K8s</li>
-        </ul>
-      </article>
 
-      <!-- 3 Proyectos -->
-      <article class="scr" data-name="proyectos">
-        <h1>CATALOGO DE PROYECTOS RECIENTES Y COLABORATIVOS</h1>
-        <div class="cols">
-          <div>
-            <h2>PROYECTOS RECIENTES</h2>
-            <div class="proj"><b>&lt;/&gt;</b><div><h3>Apex Engine</h3><p>Full-stack Java backend for a 3D engine. (Java, Spring Boot, SQL)</p></div></div>
-            <div class="proj"><b>▯</b><div><h3>Horizon Mobile</h3><p>React Native task management app. (React, React Native, Python API)</p></div></div>
-            <div class="proj"><b>&gt;_</b><div><h3>Core Ops Suite</h3><p>Internal tooling platform for operations. (React.js, PostgresSQL, Kubernetes)</p></div></div>
-          </div>
-          <div>
-            <h2>COLABORACIONES</h2>
-            <div class="proj"><b>◎</b><div><h3>Orion Mesh</h3><p>Distributed data pipeline for IoT. (Java, Python, Docker, Kubernetes)</p></div></div>
-            <div class="proj"><b>➚</b><div><h3>Titan Dev Kit</h3><p>Documentation hub and dev portal. (React.js, HTML, CSS, React.js)</p></div></div>
-            <div class="proj"><b>⚙</b><div><h3>System Integrity</h3><p>CI/CD pipeline automation suite. (Python, Docker, K8s, Git)</p></div></div>
-          </div>
-        </div>
-      </article>
+    <!--========== SCROLL UP ==========-->
 
-      <!-- 4 Contacto -->
-      <article class="scr" data-name="contacto">
-        <h1>TIENES ALGUNA IDEA EN MENTE?<small>PONTE EN CONTACTO CONMIGO Y LO MATERIALIZAMOS</small></h1>
-        <div class="cols contact">
-          <form id="form" novalidate>
-            <label>NOMBRE:<input class="frame" id="nombre" autocomplete="name" placeholder="Tu nombre"></label>
-            <label>EMAIL:<input class="frame" id="email" type="email" autocomplete="email" placeholder="ejemplo@correo.com"></label>
-            <label>MENSAJE:<textarea class="frame" id="mensaje" rows="3" placeholder="Cuéntame tu idea"></textarea></label>
-            <div class="row"><button class="send" type="submit">ENVIAR</button><span id="status" role="status"></span></div>
-          </form>
-          <nav class="links">
-            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"><b>in</b>LinkedIn</a>
-            <a href="https://github.com/" target="_blank" rel="noopener"><b>GH</b>GitHub</a>
-            <a href="mailto:felipeortizgamboa@example.com"><b>✉</b>Email:</a>
-            <p>felipeortizgamboa@example.com</p>
-          </nav>
-        </div>
-      </article>
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+    <!--=============== SCROLLREVEAL ===============-->
+    <script src="js/scrollreveal.min.js"></script>
 
-      <!-- 5 System off -->
-      <article class="scr center" data-name="off">
-        <h1 class="big">SYSTEM OFF</h1>
-        <p id="offMsg">APAGANDO SISTEMA...</p>
-      </article>
+    <!--=============== SWIPER JS ===============-->
+    <script src="js/swiper-bundle.min.js"></script>
 
-    </div>
-  </section>
+    <!--=============== EMAIL JS ===============-->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 
-  <!-- Lado derecho -->
-  <aside class="side right">
-    <div class="logo sony" aria-hidden="true">SONY</div>
-    <div class="faces" aria-label="Acciones">
-      <button class="tri-b" aria-label="Inicio" data-act="home">△</button>
-      <button class="sq-b" aria-label="Pantalla anterior" data-act="prev">□</button>
-      <button class="ci-b" aria-label="Apagar" data-act="off">○</button>
-      <button class="cr-b" aria-label="Pantalla siguiente" data-act="next">✕</button>
-    </div>
-    <div class="pill-wrap"><i class="pill play-pill"></i><span>PLAY</span></div>
-    <button class="stick" aria-label="Pantalla siguiente" data-act="next"></button>
-  </aside>
-</main>
-<p class="hint">Usa ← → del teclado, el D-pad o los botones △ □ ○ ✕ para navegar</p>
-<script src="js/app.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="js/app.js"></script>
 </body>
+
 </html>
