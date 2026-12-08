@@ -71,6 +71,9 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   font-family: var(--body-font);
   font-size: var(--normal-font-size);
   background-color: var(--body-color);
@@ -201,6 +204,7 @@ body.dark-theme {
 
 .main {
   overflow: hidden; /* For animation */
+  flex: 1; /* Empuja el footer al final en páginas cortas */
 }
 
 /*=============== HEADER & NAV ===============*/

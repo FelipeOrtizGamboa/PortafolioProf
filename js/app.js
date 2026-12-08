@@ -34,25 +34,28 @@ const  linkAction = () => {
 navLink.forEach(n => n.addEventListener('click', linkAction));
 
 /*=============== SWIPER PROJECTS ===============*/
+/* Solo existe en proyectos.html */
 
-let swiper =  new Swiper(".projects__container", {
-    cssMode: true,
-    spaceBetween: 24,
+if (document.querySelector('.projects__container') && typeof Swiper !== 'undefined') {
+    new Swiper(".projects__container", {
+        cssMode: true,
+        spaceBetween: 24,
 
-    navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev"
-    },
-    pagination: {
-        el: ".swiper-pagination",
-    },
-    breakpoints: {
-        1200: {
-            slidesPerView: 2,
-            spaceBetween: -56,
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev"
         },
-    },
-});
+        pagination: {
+            el: ".swiper-pagination",
+        },
+        breakpoints: {
+            1200: {
+                slidesPerView: 2,
+                spaceBetween: -56,
+            },
+        },
+    });
+}
 
 /*=============== EMAIL JS ===============*/
 
@@ -107,33 +110,10 @@ const sendEmail = (e) => {
     };
 };
 
-contactForm.addEventListener('submit', sendEmail)
-
-/*=============== SCROLL SECTIONS ACTIVE LINK ===============*/
-
-const sections = document.querySelectorAll('section[id]');
-
-const scrollActive = () => {
-    const scrollDown = window.scrollY;
-
-    sections.forEach(current => {
-        const sectionHeight = current.offsetHeight,
-            sectionTop = current.offsetTop - 58,
-            sectionId = current.getAttribute('id'),
-            sectionsClass = document.querySelector('.nav__menu a[href="#' + sectionId + '"]');
-
-        if (sectionsClass) {
-            if (scrollDown > sectionTop && scrollDown <= sectionTop + sectionHeight) {
-                sectionsClass.classList.add('active-link');
-            } else {
-                sectionsClass.classList.remove('active-link');
-            }
-        }
-
-    });
-};
-
-window.addEventListener('scroll', scrollActive);
+/* Solo existe en contacto.html */
+if (contactForm) {
+    contactForm.addEventListener('submit', sendEmail)
+}
 
 /*=============== SHOW SCROLL UP ===============*/ 
 
@@ -204,10 +184,10 @@ const sr = ScrollReveal({
 });
 
 sr.reveal(`.home__data, .projects__container, .testimonial__container, .footer__container` )
-sr.reveal(`home__info div`, {delay: 600, origin: 'buttom', interval: 100})
-sr.reveal(`.skills__content:nth-child(1), .contact__content:nth-child(1)`, {origin: 'letf'})
+sr.reveal(`.home__info div`, {delay: 600, origin: 'bottom', interval: 100})
+sr.reveal(`.skills__content:nth-child(1), .contact__content:nth-child(1)`, {origin: 'left'})
 sr.reveal(`.skills__content:nth-child(2), .contact__content:nth-child(2)`, {origin: 'right'})
-sr.reveal(`.qualification__content, .services__card`, {inverval: 100})
+sr.reveal(`.qualification__content, .services__card`, {interval: 100})
 
 
 // // Loading

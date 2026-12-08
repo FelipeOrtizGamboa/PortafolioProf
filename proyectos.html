@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="img/profiles.png" type="image/x-icon">
+
+    <!--=============== REMIXICONS ===============-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!--=============== SWIPER CSS ===============-->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <title>Proyectos | Portafolio Felipe</title>
+</head>
+
+<body>
+    <!--==================== HEADER ====================-->
+
+    <header class="header" id="header">
+
+        <nav class="nav container">
+            <a href="index.html" class="nav__logo">
+                Felipe Ortiz Gamboa
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list grid">
+                    <li class="nav__item">
+                        <a href="index.html" class="nav__link">
+                            <i class="ri-home-5-line"></i> Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="skills.html" class="nav__link">
+                            <i class="ri-trophy-line"></i> Skills
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="titulos.html" class="nav__link">
+                            <i class="ri-book-open-line"></i> Titulos
+                        </a>
+                    </li>
+
+                     <li class="nav__item">
+                        <a href="servicios.html" class="nav__link">
+                            <i class="ri-briefcase-line"></i> Servicios
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="proyectos.html" class="nav__link active-link" aria-current="page">
+                            <i class="ri-image-line"></i> Proyectos
+                        </a>
+                    </li> 
+
+                    <li class="nav__item">
+                        <a href="contacto.html" class="nav__link">
+                            <i class="ri-chat-3-line"></i> Contactos
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+
+            <div class="nav__buttons">
+                <!-- Theme change button -->
+                <i class="ri-moon-line change-theme" id="theme-button"></i>
+
+                <!-- Toggle button -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-4-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+        <!--==================== PROJECTS ====================-->
+        <section class="projects section" id="projects">
+            <h2 class="section__title">Proyectos</h2>
+            <span class="section__subtitle">Trabajos más recientes</span>
+
+            <div class="container section__border">
+                <div class="projects__container swiper mySwiper">
+                    <div class="swiper-wrapper">
+
+                        <!--==================== PROJECTS 1 ====================-->
+                        <div class="projects__content swiper-slide">
+                            <img src="img/project1.png" alt="projects image" class="projects__img">
+
+                            <div>
+                                <span class="projects__subtitle">Ratón de Biblioteca</span>
+                                <h1 class="projects__title">Ecommerce librería virtual</h1>
+
+                                <a href="https://andresflorezdev.github.io/COUDEX_FRONT_GROUP_6/" class="projects__button" target="_blank">
+                                    Ver demo <i class="ri-arrow-right-line"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!--==================== PROJECTS 2 ====================-->
+                        <div class="projects__content swiper-slide">
+                            <img src="img/project2.png" alt="projects image" class="projects__img">
+
+                            <div>
+                                <span class="projects__subtitle">WEB</span>
+                                <h1 class="projects__title">TaskPlaning</h1>
+
+                                <a href="https://felipeortizgamboa.github.io/TaskPlanning/" class="projects__button" target="_blank">
+                                    Ver demo <i class="ri-arrow-right-line"></i>
+                                                  </a>
+                            </div>
+                        </div>
+
+                        <!--==================== PROJECTS 3 ====================-->
+                        <!-- <div class="projects__content swiper-slide">
+                            <img src="img/project3.jpg" alt="projects image" class="projects__img">
+
+                            <div>
+                                <span class="projects__subtitle">Animation</span>
+                                <h1 class="projects__title">Animation Prototypes</h1>
+
+                                <a href="#" class="projects__button">
+                                    Viem demo <i class="ri-arrow-right-line"></i>
+                                </a>
+                            </div>
+                        </div> -->
+
+
+                        <!--==================== Swiper arrows ====================-->
+                        <div class="swiper-button-next">
+                            <i class="ri-arrow-right-s-line"></i>
+                        </div>
+
+                        <div class="swiper-button-prev">
+                            <i class="ri-arrow-left-s-line"></i>
+                        </div>
+
+                        <!--==================== Swiper pagination ====================-->
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Felipe</h1>
+            <p>FullStack Developer</p>
+
+            <ul class="footer__list">
+                <li>
+                    <a href="index.html" class="footer__link">inicio</a>
+                </li>
+
+                <li>
+                    <a href="skills.html" class="footer__link">Skills</a>
+                </li>
+
+                <li>
+                    <a href="proyectos.html" class="footer__link">Proyectos</a>
+                </li>
+            </ul>
+
+            <ul class="footer__social">
+                <a href="https://www.linkedin.com/in/felipe-ortiz-gamboa-desarrollador-fullstack/" target="_blank" class="footer__social-link">
+                    <i class="ri-linkedin-box-line"></i>
+                </a>
+
+                <a href="https://github.com/FelipeOrtizGamboa" target="_blank" class="footer__social-link">
+                    <i class="ri-github-line"></i>
+                </a>
+
+            </ul>
+
+            <span class="footer__copy">
+                &#169; Copyright Felipe. All rights reserved
+            </span>
+        </div>
+    </footer>
+
+
+
+    <!--========== SCROLL UP ==========-->
+
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="ri-arrow-up-line"></i>
+    </a>
+    <!--=============== SCROLLREVEAL ===============-->
+    <script src="js/scrollreveal.min.js"></script>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="js/swiper-bundle.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="js/app.js"></script>
+</body>
+
+</html>

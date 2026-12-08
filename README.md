@@ -1,29 +1,31 @@
 # 💼 Portafolio Profesional · Felipe Ortiz Gamboa
 
-Portafolio personal responsive de **Felipe Ortiz Gamboa**, desarrollador Full Stack de Bogotá, Colombia. Está construido con **HTML, CSS y JavaScript** puros (sin frameworks) y presenta su perfil, habilidades, formación, experiencia, servicios, proyectos y un formulario de contacto.
+Portafolio personal responsive de **Felipe Ortiz Gamboa**, desarrollador Full Stack de Bogotá, Colombia. Está construido con **HTML, CSS y JavaScript** puros (sin frameworks) como un sitio **multipágina**: cada sección (perfil, habilidades, formación, servicios, proyectos y contacto) tiene su propia página.
 
 ## ✨ Características
 
 - Diseño **responsive** para móvil, tablet y escritorio.
 - **Tema claro y oscuro** con botón de cambio; la preferencia se guarda en `localStorage`.
-- **Menú de navegación** con versión móvil desplegable y enlace activo según la sección visible.
-- **Animaciones al hacer scroll** con ScrollReveal.
+- **Menú de navegación** con versión móvil desplegable y enlace activo según la página actual.
+- **Animaciones al cargar y hacer scroll** con ScrollReveal.
 - **Carrusel de proyectos** con Swiper (navegación con flechas y paginación).
 - **Formulario de contacto** que envía correos con EmailJS, con validación de campos y mensaje de confirmación.
 - Botón de contacto directo por **WhatsApp** con mensaje predefinido.
 - Enlaces a **LinkedIn**, **GitHub** y descarga de la **hoja de vida** en PDF.
 - Botón **"volver arriba"** y cambio de fondo del encabezado al hacer scroll.
 
-## 🧭 Secciones
+## 🧭 Páginas
 
-| Sección | Contenido |
-| --- | --- |
-| **Inicio** | Presentación, foto de perfil, biografía, datos de contacto, años de experiencia y proyectos completados |
-| **Skills** | Front-End (HTML, CSS, JavaScript, GitHub) y Backend & Terminal (SQL, Node.js, Bash) |
-| **Títulos** | Educación (SENA, Generation Colombia, CIES) y experiencia laboral |
-| **Servicios** | Desarrollo de páginas web |
-| **Proyectos** | Ratón de Biblioteca (ecommerce de librería virtual) y TaskPlanning |
-| **Contacto** | Correo, WhatsApp y formulario de proyecto |
+| Página | Archivo | Contenido |
+| --- | --- | --- |
+| **Inicio** | `index.html` | Presentación, foto de perfil, enlaces a LinkedIn, GitHub y hoja de vida, años de experiencia y proyectos completados |
+| **Skills** | `skills.html` | Front-End (HTML, CSS, JavaScript, GitHub) y Backend & Terminal (SQL, Node.js, Bash) |
+| **Títulos** | `titulos.html` | Educación (SENA, Generation Colombia, CIES) y experiencia laboral |
+| **Servicios** | `servicios.html` | Desarrollo de páginas web |
+| **Proyectos** | `proyectos.html` | Ratón de Biblioteca (ecommerce de librería virtual) y TaskPlanning, en un carrusel |
+| **Contacto** | `contacto.html` | Correo, WhatsApp y formulario de proyecto |
+
+Todas las páginas comparten el mismo menú, pie de página, `css/styles.css` y `js/app.js`. Swiper solo se carga en `proyectos.html` y EmailJS solo en `contacto.html`.
 
 ## 🛠️ Tecnologías
 
@@ -38,7 +40,12 @@ Portafolio personal responsive de **Felipe Ortiz Gamboa**, desarrollador Full St
 
 ```
 Portafolio/
-├── index.html
+├── index.html          # Inicio
+├── skills.html
+├── titulos.html
+├── servicios.html
+├── proyectos.html
+├── contacto.html
 ├── README.md
 ├── css/
 │   ├── styles.css
@@ -76,8 +83,8 @@ Si quieres usar tu propia cuenta, crea un servicio y una plantilla en [emailjs.c
 ## 🎨 Personalización
 
 - **Colores y tipografía:** variables CSS al inicio de `css/styles.css` (modo claro y modo oscuro `.dark-theme`).
-- **Proyectos:** agrega un nuevo bloque `swiper-slide` dentro de la sección `#projects` en `index.html` con su imagen en `img/`.
-- **Skills y títulos:** edita directamente las secciones `#skills` y `#qualification` en `index.html`.
+- **Proyectos:** agrega un nuevo bloque `swiper-slide` dentro de la sección `#projects` en `proyectos.html` con su imagen en `img/`.
+- **Skills y títulos:** edita directamente `skills.html` (`#skills`) y `titulos.html` (`#qualification`).
 
 ## 🔗 Proyectos destacados
 
