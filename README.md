@@ -59,6 +59,14 @@ Portafolio/
     └── HV_FelipeOrtizGamboa_Desarrollo_Software.pdf
 ```
 
+## 🌐 Deploy
+
+El portafolio está publicado con GitHub Pages:
+
+👉 **[Portafolio Felipe — Fullstack Developer](https://felipeortizgamboa.github.io/PortafolioProf/index.html)**
+
+https://felipeortizgamboa.github.io/PortafolioProf/index.html
+
 ## 🚀 Cómo ejecutarlo
 
 1. Clona o descarga el repositorio:
